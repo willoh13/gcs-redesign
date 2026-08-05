@@ -1,0 +1,55 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body{margin:0;background:#0E0E10;font-family:system-ui;display:flex;gap:24px;padding:24px;color:#EDEAE0}
+.opt{display:flex;flex-direction:column;gap:8px;align-items:center}
+.opt svg{display:block;border:1px solid #333}
+.opt span{font:11px ui-monospace,monospace;color:#888}
+</style></head><body>
+
+<!-- A: G monogram on a circle. Steel ink background, safety-vest yellow G. -->
+<div class="opt">
+<svg id="a" width="64" height="64" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="12" fill="#0E0E10"/>
+<text x="32" y="46" text-anchor="middle" font-family="Impact,Helvetica Neue,sans-serif" font-weight="900" font-size="42" fill="#E8D11C">G</text>
+<rect x="6" y="58" width="52" height="3" fill="#E8D11C"/>
+</svg>
+<span>A · G monogram</span>
+</div>
+
+<!-- B: I-beam silhouette, safety-vest stripe. The mark IS the trade. -->
+<div class="opt">
+<svg id="b" width="64" height="64" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="12" fill="#0E0E10"/>
+<polygon points="22,8 42,8 48,14 56,14 56,24 60,28 60,36 56,40 56,50 48,50 42,56 22,56 16,50 8,50 8,40 4,36 4,28 8,24 8,14 16,14" fill="#3A3D42"/>
+<rect x="22" y="30" width="20" height="4" fill="#E8D11C"/>
+</svg>
+<span>B · I-beam</span>
+</div>
+
+<!-- C: Eyebrow-rule + name. Editorial / newsprint energy. -->
+<div class="opt">
+<svg id="c" width="64" height="64" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="12" fill="#0E0E10"/>
+<rect x="6" y="6" width="52" height="3" fill="#E8D11C"/>
+<text x="32" y="42" text-anchor="middle" font-family="Impact,Helvetica Neue,sans-serif" font-weight="900" font-size="28" fill="#EDEAE0">GCS</text>
+<rect x="6" y="55" width="52" height="3" fill="#E8D11C"/>
+</svg>
+<span>C · GCS bars</span>
+</div>
+
+<!-- D: Weld-spark asterisk + steel backing. The job, abstracted to one mark. -->
+<div class="opt">
+<svg id="d" width="64" height="64" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="12" fill="#0E0E10"/>
+<g stroke="#E8D11C" stroke-width="6" stroke-linecap="round">
+<line x1="32" y1="14" x2="32" y2="50"/>
+<line x1="14" y1="32" x2="50" y2="32"/>
+<line x1="20" y1="20" x2="44" y2="44"/>
+<line x1="44" y1="20" x2="20" y2="44"/>
+</g>
+<circle cx="32" cy="32" r="3" fill="#E8D11C"/>
+</svg>
+<span>D · Weld spark</span>
+</div>
+
+</body></html>
