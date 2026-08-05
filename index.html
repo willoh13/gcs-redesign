@@ -99,9 +99,9 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 .service__title em{font-style:normal;color:var(--vest-deep);font-family:var(--font-display)}
 .service__desc{font-size:var(--type-body);color:var(--steel);max-width:52ch;line-height:1.55}
 .about{background:var(--ink);color:var(--paper);overflow:hidden;perspective:1200px}
-.about__inner{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
-@media (min-width:880px){.about__inner{grid-template-columns:1fr 1.2fr;gap:96px}}
-.about__h2{font-family:var(--font-display);font-size:var(--type-h2);line-height:0.96;letter-spacing:0.02em;text-transform:uppercase;color:var(--paper)}
+.about__inner{display:grid;grid-template-columns:1fr;gap:36px;align-items:start}
+@media (min-width:880px){.about__inner{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
+.about__h2{font-family:var(--font-display);font-size:clamp(2.2rem,1.4rem + 3vw,4.2rem);line-height:0.96;letter-spacing:0.02em;text-transform:uppercase;color:var(--paper);max-width:18ch;margin-bottom:18px}
 .about__h2 em{font-style:normal;color:var(--vest);font-family:var(--font-display)}
 .about__lede{font-family:var(--font-display);font-size:clamp(1.4rem,1.1rem + 1vw,2rem);text-transform:uppercase;letter-spacing:0.02em;line-height:1.1;color:var(--concrete);margin:24px 0 32px;max-width:32ch}
 .about__body p{font-size:clamp(1.05rem,0.95rem + 0.4vw,1.2rem);color:var(--concrete);margin-bottom:18px;max-width:54ch}
@@ -241,23 +241,23 @@ button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 
 <!-- ── about ── -->
 <section class="section about" aria-labelledby="about-h2">
+  <div class="section__inner">
+    <p class="section__eyebrow">About Tony</p>
+    <h2 class="about__h2" id="about-h2">
+      Thirty years on the<br><em>tools.</em> One number<br>on the truck.
+    </h2>
+    <p class="about__lede" data-reveal>
+      When the work gets complicated, you want the person doing the estimating running the machine.
+    </p>
+  </div>
   <div class="section__inner about__inner">
-    <div>
-      <p class="section__eyebrow">About Tony</p>
-      <h2 class="about__h2" id="about-h2">
-        Thirty years on the<br><em>tools.</em> One number<br>on the truck.
-      </h2>
-      <p class="about__lede" data-reveal>
-        When the work gets complicated, you want the person doing the estimating running the machine.
-      </p>
-      <figure class="portrait">
-        <img class="portrait__img" src="img/tradesman.jpg" alt="Construction tradesman in work gear holding a tool at a jobsite" loading="lazy" width="800" height="1200">
-        <figcaption class="portrait__caption">
-          <span>Tony Greene · Owner</span>
-          <b>EST. 1995</b>
-        </figcaption>
-      </figure>
-    </div>
+    <figure class="portrait">
+      <img class="portrait__img" src="img/tradesman.jpg" alt="Construction tradesman in work gear holding a tool at a jobsite" loading="lazy" width="800" height="1200">
+      <figcaption class="portrait__caption">
+        <span>Tony Greene · Owner</span>
+        <b>EST. 1995</b>
+      </figcaption>
+    </figure>
     <div class="about__body">
       <p data-reveal>
         Tony started on jobs in 1995. Welding his way across residential, commercial, and marine sites in the Seattle metro. He holds a Washington State contractor's license (GREENCS741JL) and operates both as a certified welder and a heavy-equipment operator.
