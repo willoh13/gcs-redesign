@@ -52,7 +52,7 @@
   --type-mono:    13px;
   --type-mono-lg: 17px;
   --type-h2:      clamp(2.4rem, 1.4rem + 4.5vw, 4.8rem);
-  --type-h1:      clamp(3rem, 1.6rem + 6.8vw, 7.2rem);
+  --type-h1:      clamp(2.4rem, 1.2rem + 4.5vw, 5rem);
   --field-pad:    clamp(16px, 3vw, 40px);
 }
 
@@ -165,14 +165,17 @@ img { display: block; max-width: 100%; height: auto; }
 .hero {
   display: grid;
   grid-template-columns: 1.05fr 1fr;
-  gap: 32px;
+  gap: 24px;
   align-items: stretch;
-  min-height: 78vh;
+  min-height: 0;
+  padding-top: 32px;
+  padding-bottom: 32px;
 }
 .hero__copy {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 16px;
   padding-right: 12px;
 }
 .hero__eyebrow {
@@ -194,16 +197,17 @@ img { display: block; max-width: 100%; height: auto; }
   font-family: var(--font-display);
   font-weight: 400;
   font-size: var(--type-h1);
-  line-height: 0.94;
+  line-height: 0.92;
   letter-spacing: 0.005em;
   text-transform: uppercase;
-  margin: 0 0 24px;
+  margin: 0 0 12px;
 }
 .hero__h1 .accent { color: var(--accent); }
 .hero__sub {
-  font-size: var(--type-mono-lg);
-  max-width: 38ch;
-  margin: 0 0 24px;
+  font-size: var(--type-mono);
+  max-width: 42ch;
+  margin: 0 0 12px;
+  line-height: 1.5;
 }
 .hero__cta {
   display: inline-flex;
@@ -230,8 +234,8 @@ img { display: block; max-width: 100%; height: auto; }
   letter-spacing: 0.12em;
   border-top: 1px dashed var(--rule-mid);
   border-bottom: 1px dashed var(--rule-mid);
-  padding: 8px 0;
-  margin-top: 28px;
+  padding: 6px 0;
+  margin-top: 4px;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
@@ -248,7 +252,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .hero__photo-frame {
   position: relative;
-  aspect-ratio: 4/5;
+  aspect-ratio: 5/4;
   overflow: hidden;
   background: var(--paper-deep);
   background-image: linear-gradient(135deg, var(--grid) 0 1px, transparent 1px) 0 0/12px 12px;
